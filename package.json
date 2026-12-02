@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json.schemastore.org/package.json",
+  "name": "@narsil/pim",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "license": "SEE LICENSE IN LICENSE.md",
+  "workspaces": [
+    "vendor/narsil/base"
+  ]
+}

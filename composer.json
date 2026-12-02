@@ -1,0 +1,23 @@
+{
+  "$schema": "https://getcomposer.org/schema.json",
+  "name": "narsil/pim",
+  "type": "library",
+  "keywords": [
+    "alpine",
+    "blade",
+    "laravel",
+    "livewire",
+    "tailwind"
+  ],
+  "license": "proprietary",
+  "require": {
+    "narsil/base": "dev-main"
+  },
+  "autoload": {
+    "psr-4": {
+      "Narsil\\Pim\\": "src/"
+    }
+  },
+  "minimum-stability": "dev",
+  "prefer-stable": true
+}
